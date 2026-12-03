@@ -8,6 +8,16 @@
 
 ---
 
+## 效果预览
+
+| STM32F429 主界面 | 手机端 MQTT 面板 |
+|---|---|
+| ![界面](docs/screenshots/ui.png) | ![手机端](docs/screenshots/app.jpg) |
+
+![接线实物](docs/screenshots/hardware.jpg)
+
+---
+
 ## 1. 系统结构
 
 ```
