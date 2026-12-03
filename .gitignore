@@ -1,0 +1,38 @@
+# ---------- 构建产物 ----------
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+*.lst
+
+# ---------- IDE / 编辑器 ----------
+.vscode/
+.settings/
+.project
+.cproject
+*.uvguix*
+*.uvoptx
+*.uvprojx
+.mxproject
+.devcontainer/
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+
+# ---------- 系统 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- 本地备份 ----------
+*.bak
+*.old
+*.orig
