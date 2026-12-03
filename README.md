@@ -8,16 +8,6 @@
 
 ---
 
-## 效果预览
-
-| STM32F429 主界面 | 手机端 MQTT 面板 |
-|---|---|
-| ![界面](docs/screenshots/ui.png) | ![手机端](docs/screenshots/app.jpg) |
-
-![接线实物](docs/screenshots/hardware.jpg)
-
----
-
 ## 1. 系统结构
 
 ```
@@ -162,3 +152,11 @@ esp32/                  ESP-IDF 桥接工程
 tools/                  PC 端测试脚本（串口/TCP/MQTT）
 docs/                   设计说明
 ```
+
+## 9. 效果预览
+
+| STM32F429 主界面 | 手机端 MQTT 面板 |
+|---|---|
+| ![界面](docs/screenshots/ui.png) | ![手机端](docs/screenshots/app.jpg) |
+
+![接线实物](docs/screenshots/hardware.jpg)
